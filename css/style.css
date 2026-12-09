@@ -105,3 +105,54 @@ button { background: none;
 border: none; 
 cursor: pointer; 
 } 
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-24);
+    border-bottom: 1px solid var(--color-highlight);
+}
+
+.header__logo {
+    font-family: var(--font-title);
+    font-size: var(--fs-xl);
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.header__logo-plus {
+    font-family: var(--font-title);
+    color: var(--color-secondary);
+    font-size: var(--fs-xl);
+    font-weight: 700;
+}
+
+.header__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-4);
+    min-height: 3rem;
+    padding: 0 var(--space-4);
+    font: inherit;
+
+}
+
+.header__toggle:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+.header__icon--close { display: none; }
+.header__toggle[aria-expanded="true"] .header__icon--open { display: none; }
+.header__toggle[aria-expanded="true"] .header__icon--close { display: block; }
+
+.header__nav {
+    display: none;
+    width: 100%;
+}
+
+.header__nav--open { 
+    display: block; 
+}
