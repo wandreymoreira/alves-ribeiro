@@ -1,0 +1,107 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+:root {
+  /* cores */
+  --color-primary: #173B67;
+  --color-secondary: #376A9D;
+  --color-highlight: #DCEAF5;
+  --color-background: #F7F9FC;
+  --color-white: #FFFFFF;
+  --color-text: #263445;
+  --color-text-light: #687586; /* usar só sobre branco */
+
+  /* fontes */
+  --font-title: 'Source Serif 4', serif;
+  --font-body: 'Source Sans 3', sans-serif;
+
+  /* tamanhos de texto (celular) */
+ 
+--fs-xs: 0.75rem; /* 12px - Legendas, rodapé, selos */ 
+--fs-sm: 0.875rem; /* 14px - Textos secundários, labels */ 
+--fs-base: 1rem; /* 16px - Texto principal (parágrafos) */ 
+--fs-md: 1.125rem; /* 18px - Parágrafo de destaque (subheadline) */
+--fs-lg: 1.25rem; /* 20px - Títulos de cards / h4 */ 
+--fs-xl: 1.5rem; /* 24px - Subtítulos / h3 */ 
+--fs-2xl: 2rem; /* 32px - Títulos de seção / h2 */ 
+--fs-3xl: 2.5rem; /* 40px - Título principal mobile / h1 */ 
+
+  --line-height-base: 1.5;
+  --line-height-heading: 1.2;
+
+  /* Espaçamento */
+/* Micro-espaçamentos (ajustes finos dentro de componentes) */ 
+--space-4: 0.25rem; /* 4px - Ícone perto de texto, bordas internas */ 
+--space-8: 0.5rem; /* 8px - Espaço entre label e input, tags */ 
+--space-12: 0.75rem; /* 12px - Padding vertical de botões pequenos */ 
+
+/* Espaçamentos padrão (componentes e blocos) */ 
+
+--space-16: 1rem; /* 16px - Gap padrão entre elementos, padding de cards no mobile */ 
+--space-24: 1.5rem; /* 24px - Padding interno de cards, espaço entre parágrafos/títulos */ 
+--space-32: 2rem; /* 32px - Separação entre grupos de conteúdo dentro de uma seção */ 
+
+/* Macro-espaçamentos (estrutura da página e seções) */
+
+ --space-48: 3rem; /* 48px - Padding vertical de seções no celular */
+ --space-64: 4rem; /* 64px - Separação entre blocos grandes */ 
+--space-80: 5rem; /* 80px - Padding vertical de seções no desktop */ 
+--space-96: 6rem; /* 96px - Seções de destaque / Hero no desktop */ 
+
+  /* Estrutura */
+  --container-max-width: 1200px;
+  --border-radius: 8px;
+  --transition-speed: 0.2s ease;
+
+/* medidas */
+  --container: 1120px;
+  --radius: 4px;
+  --radius-large: 8px;
+}
+
+*, *::before, *::after { 
+box-sizing: border-box; } 
+
+* { 
+margin: 0; 
+padding: 0; 
+} 
+
+html { scroll-behavior: smooth; 
+-webkit-text-size-adjust: 100%; 
+} 
+
+img, picture, video, canvas, svg { 
+display: block; 
+max-width: 100%; 
+height: auto; 
+} 
+
+input, button, textarea, select {
+font: inherit; 
+color: inherit; 
+} 
+
+p,
+ h1, 
+h2, 
+h3, 
+h4, 
+h5, 
+h6 { 
+overflow-wrap: break-word; 
+} 
+
+ul, ol { 
+list-style: none; 
+} 
+
+a { 
+text-decoration: none; 
+color: inherit; 
+} 
+
+button { background: none;
+border: none; 
+cursor: pointer; 
+} 
