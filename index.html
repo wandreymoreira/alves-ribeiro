@@ -4,12 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ALVES & RIBEIRO | CONSULTORIA CONTÁBIL</title>
-    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="header">
-        <a href="index.html" class="header__logo"aria-label="Alves & Ribeiro, página inicial">A<span class="header__logo-plus">+</span>R</a>
+
+        <a href="index.html" class="header__logo" aria-label="Alves &amp; Ribeiro Consultoria Contábil, página inicial">
+  <span class="header__logo-monogram" aria-hidden="true">A<span class="header__logo-plus">+</span>R</span>
+  <span class="header__logo-text">
+    <span class="header__logo-name">Alves &amp; Ribeiro</span>
+    <span class="header__logo-tagline">Consultoria Contábil</span>
+  </span>
+</a>
 
         <button class="header__toggle" type="button" aria-expanded="false" aria-controls="main-nav">
             <svg class="header__icon header__icon--open" viewBox="0 0 24 24" width="24" height="24"
@@ -22,20 +29,41 @@
          aria-hidden="true" focusable="false">
       <path d="M6 6l12 12M18 6L6 18"/>
     </svg>
-    <span class="header__toggle-label"></span>
+    <span class="header__toggle-label visually-hidden">Menu</span>
 
         </button>
-
+        <div class="header__backdrop" aria-hidden="true"></div>
         <nav class="header__nav" id="main-nav" aria-label="Principal">
+            <div class="header__nav-top">
+                <a href="index.html" class="header__nav-logo" tabindex="-1" aria-hidden="true">
+                    A<span class="header__logo-plus">+</span>R
+                </a>
+            </div>
             <ul class="header__list">
                 <li class="header__item"><a href="index.html" class="header__link">Início</a></li>
                 <li class="header__item"><a href="sobre.html" class="header__link">Sobre</a></li>
                 <li class="header__item"><a href="servicos.html" class="header__link">Serviços</a></li>
                 <li class="header__item"><a href="contato.html" class="header__link">Contato</a></li>
-                <li class="header__item"><a href="#" class="header__link-main">Falar com um contador</a></li>
+                <li class="header__item header__item--cta"><a class="button button--secondary" href="https://wa.me/5534900000000" target="_blank" rel="noopener">
+        Falar com um contador
+        <span class="visually-hidden">(abre o WhatsApp em nova aba)</span></a> </li>
             </ul>
+            <p class="header__meta">Atendimento seg. a sex., 8h às 18h</p>
         </nav>
     </header>
+    <main>
+        <section class="hero">
+
+            <div class="hero__container">
+                <h1 class="hero__title">Tenha segurança para pagar apenas os impostos que a sua empresa realmente deve dentro da lei</h1>
+                <p class="hero__description">Analisamos individualmente o faturamento, a folha de pagamento e o enquadramento tributário do seu negócio para identificar oportunidades reais de economia e orientar decisões seguras — sem fórmulas prontas e sem "contabilês".</p>
+                <img src="img/hero-meeting.webp" alt="" class="hero__image">
+                <a href="" class="hero__button-primary">Solicitar uma análise tributária</a>
+                <p class="hero__text">Atendimento on-line em todo o Brasil e presencial em Uberlândia – MG com hora marcada.</p>
+                
+            </div>
+        </section>
+    </main>
     <script src="js/script.js"></script>
 </body>
 </html>
