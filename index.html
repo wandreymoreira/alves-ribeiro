@@ -9,92 +9,412 @@
 </head>
 <body>
     <header class="header">
+  <div class="header__container">
+    <a href="index.html" class="header__logo" aria-label="Alves &amp; Ribeiro Consultoria Contábil, página inicial">
+      <span class="header__logo-monogram" aria-hidden="true">A<span class="header__logo-plus">+</span>R</span>
+      <span class="header__logo-text">
+        <span class="header__logo-name">Alves &amp; Ribeiro</span>
+        <span class="header__logo-tagline">Consultoria Contábil</span>
+      </span>
+    </a>
 
-        <a href="index.html" class="header__logo" aria-label="Alves &amp; Ribeiro Consultoria Contábil, página inicial">
-  <span class="header__logo-monogram" aria-hidden="true">A<span class="header__logo-plus">+</span>R</span>
-  <span class="header__logo-text">
-    <span class="header__logo-name">Alves &amp; Ribeiro</span>
-    <span class="header__logo-tagline">Consultoria Contábil</span>
-  </span>
-</a>
+    <button class="header__toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <svg class="header__icon header__icon--open" viewBox="0 0 24 24" width="24" height="24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           aria-hidden="true" focusable="false">
+        <path d="M3 6h18M3 12h18M3 18h18"/>
+      </svg>
+      <svg class="header__icon header__icon--close" viewBox="0 0 24 24" width="24" height="24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           aria-hidden="true" focusable="false">
+        <path d="M6 6l12 12M18 6L6 18"/>
+      </svg>
+      <span class="header__toggle-label visually-hidden">Menu</span>
+    </button>
 
-        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="main-nav">
-            <svg class="header__icon header__icon--open" viewBox="0 0 24 24" width="24" height="24"
-         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-         aria-hidden="true" focusable="false">
-      <path d="M3 6h18M3 12h18M3 18h18"/>
-    </svg>
-    <svg class="header__icon header__icon--close" viewBox="0 0 24 24" width="24" height="24"
-         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-         aria-hidden="true" focusable="false">
-      <path d="M6 6l12 12M18 6L6 18"/>
-    </svg>
-    <span class="header__toggle-label visually-hidden">Menu</span>
+    <div class="header__backdrop" aria-hidden="true"></div>
 
-        </button>
-        <div class="header__backdrop" aria-hidden="true"></div>
-        <nav class="header__nav" id="main-nav" aria-label="Principal">
-            <div class="header__nav-top">
-                <a href="index.html" class="header__nav-logo" tabindex="-1" aria-hidden="true">
-                    A<span class="header__logo-plus">+</span>R
-                </a>
-            </div>
-            <ul class="header__list">
-                <li class="header__item"><a href="index.html" class="header__link">Início</a></li>
-                <li class="header__item"><a href="sobre.html" class="header__link">Sobre</a></li>
-                <li class="header__item"><a href="servicos.html" class="header__link">Serviços</a></li>
-                <li class="header__item"><a href="contato.html" class="header__link">Contato</a></li>
-                <li class="header__item header__item--cta"><a class="button button--secondary" href="https://wa.me/5534900000000" target="_blank" rel="noopener">
-        Falar com um contador
-        <span class="visually-hidden">(abre o WhatsApp em nova aba)</span></a> </li>
-            </ul>
-            <p class="header__meta">Atendimento seg. a sex., 8h às 18h</p>
-        </nav>
-    </header>
+    <nav class="header__nav" id="main-nav" aria-label="Principal">
+      <div class="header__nav-top">
+        <a href="index.html" class="header__nav-logo" tabindex="-1" aria-hidden="true">
+          A<span class="header__logo-plus">+</span>R
+        </a>
+      </div>
+
+      <ul class="header__list">
+        <li class="header__item"><a href="index.html" class="header__link header__link--active">Início</a></li>
+        <li class="header__item"><a href="sobre.html" class="header__link">Sobre</a></li>
+        <li class="header__item"><a href="servicos.html" class="header__link">Serviços</a></li>
+        <li class="header__item"><a href="contato.html" class="header__link">Contato</a></li>
+        <li class="header__item header__item--cta">
+          <a class="button" href="https://wa.me" target="_blank" rel="noopener noreferrer">
+            Falar com um contador
+            <span class="visually-hidden">(abre o WhatsApp em nova aba)</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="header__meta">Atendimento seg. a sex., 8h às 18h</p>
+    </nav>
+  </div>
+</header>
+
     <main>
         <section class="hero">
+  <div class="hero__container">
+    <h1 class="hero__title">
+      Tenha segurança para pagar apenas os impostos que a sua empresa realmente deve dentro da lei
+    </h1>
+    
+    <p class="hero__description">
+      Analisamos individualmente o faturamento, a folha de pagamento e o enquadramento tributário do seu negócio para identificar oportunidades reais de economia e orientar decisões seguras — sem fórmulas prontas e sem "contabilês".
+    </p>
 
-            <div class="hero__container">
-                <h1 class="hero__title">Tenha segurança para pagar apenas os impostos que a sua empresa realmente deve dentro da lei</h1>
-                <p class="hero__description">Analisamos individualmente o faturamento, a folha de pagamento e o enquadramento tributário do seu negócio para identificar oportunidades reais de economia e orientar decisões seguras — sem fórmulas prontas e sem "contabilês".</p>
-                <img src="img/hero-meeting.webp" alt="" class="hero__image">
-                <a href="" class="hero__button-primary">Solicitar uma análise tributária</a>
-                <p class="hero__text">Atendimento on-line em todo o Brasil e presencial em Uberlândia – MG com hora marcada.</p>
-                
-            </div>
-        </section>
+    <div class="hero__media">
+      <img
+        src="img/hero-meeting.webp"
+        alt="Sócios da Alves & Ribeiro em reunião de consultoria tributária com cliente"
+        class="hero__image"
+      >
+    </div>
+
+    <div class="hero__actions">
+      <a href="#" class="hero__button-primary">
+        Solicitar uma análise tributária
+      </a>
+      <p class="hero__text">
+        Atendimento on-line em todo o Brasil e presencial em Uberlândia – MG com hora marcada.
+      </p>
+    </div>
+  </div>
+</section>
+
+
         <section class="audience">
-            <div class="audience__container">
-                <h2 class="audience__title  audience__emphasis">Você sabe se a sua empresa está pagando o imposto certo ou apenas pagando o que sempre pagou?</h2>
-                <p class="audience__text ">Muitos prestadores de serviços e pequenas empresas — especialmente nas áreas de saúde, tecnologia, engenharia, arquitetura e consultoria — seguem mês a mês emitindo notas e pagando guias sem revisar se o enquadramento atual continua fazendo sentido. Quando o faturamento muda, a folha ou o pró-labore se ajustam ou a operação cresce, o que funcionava ontem pode deixar de ser o mais eficiente hoje. Entender o cenário real da sua empresa evita decisões no escuro e ajuda a identificar caminhos legais com muito mais tranquilidade.
-</p>
+  <div class="audience__container">
+    <h2 class="audience__title audience__emphasis">
+      Você sabe se a sua empresa está pagando o imposto certo ou apenas pagando o que sempre pagou?
+    </h2>
+    <p class="audience__text">
+      Muitos prestadores de serviços e pequenas empresas — especialmente nas áreas de saúde, tecnologia, engenharia, arquitetura e consultoria — seguem mês a mês emitindo notas e pagando guias sem revisar se o enquadramento atual continua fazendo sentido. Quando o faturamento muda, a folha ou o pró-labore se ajustam ou a operação cresce, o que funcionava ontem pode deixar de ser o mais eficiente hoje. Entender o cenário real da sua empresa evita decisões no escuro e ajuda a identificar caminhos legais com muito mais tranquilidade.
+    </p>
+  </div>
+</section>
+
+
+<section class="servicos" id="servicos">
+  <div class="servicos__container">
+    <header class="servicos__header">
+      <h2 class="servicos__title">
+        Análise tributária criteriosa e acompanhamento contábil para decisões seguras
+      </h2>
+      <p class="servicos__desc">
+        Unimos o diagnóstico tributário individualizado à rotina contábil organizada para dar mais clareza e respaldo à gestão da sua empresa.
+      </p>
+    </header>
+
+    <!-- Card Principal (Planejamento Tributário) -->
+    <article class="servicos__card-main">
+      <div class="servicos__card-main-content">
+        <span class="servicos__card-main-label">Planejamento Tributário</span>
+        <h3 class="servicos__card-main-title">
+          Entenda se a sua estrutura tributária atual está alinhada ao seu negócio
+        </h3>
+
+        <!-- Fluxo Visual da Análise -->
+        <div class="servicos__flow">
+          <span class="servicos__flow-item">Faturamento</span>
+          <span class="servicos__flow-operator" aria-hidden="true">+</span>
+          <span class="servicos__flow-item">Folha e pró-labore</span>
+          <span class="servicos__flow-operator" aria-hidden="true">+</span>
+          <span class="servicos__flow-item">Atividade</span>
+          <span class="servicos__flow-operator servicos__flow-operator--arrow" aria-hidden="true">→</span>
+          <div class="servicos__flow-result">
+            <strong class="servicos__flow-result-title">Análise do regime</strong>
+            <span class="servicos__flow-result-desc">Comparação entre regimes e Fator R</span>
+          </div>
+        </div>
+
+        <p class="servicos__card-main-desc">
+          No planejamento tributário, analisamos os números, a atividade, o faturamento e a composição de custos e folha/pró-labore da sua empresa para avaliar caminhos possíveis dentro da lei — como a comparação entre regimes tributários e a verificação de regras específicas aplicáveis a serviços, como o Fator R. Em vez de aplicar fórmulas genéricas ou prometer economia automática antes de olhar os dados, fazemos uma leitura técnica individual para mostrar o que faz sentido e o que oferece risco.
+        </p>
+
+        <a href="#" class="servicos__card-main-btn">
+          Solicitar uma análise tributária
+        </a>
+      </div>
+    </article>
+
+    <!-- Grid dos 4 Serviços Secundários -->
+    <div class="servicos__secondary-grid">
+      <article class="servicos__card-secondary">
+        <h3 class="servicos__card-secondary-title servicos__card-secondary-emphasis">
+          Contabilidade para empresas
+        </h3>
+        <p class="servicos__card-secondary-desc">
+          Rotina contábil e fiscal organizada, com entregas em dia e relatórios claros para você acompanhar o caixa, as obrigações do mês e a saúde financeira do negócio.
+        </p>
+      </article>
+
+      <article class="servicos__card-secondary">
+        <h3 class="servicos__card-secondary-title servicos__card-secondary-emphasis">
+          Abertura de empresas
+        </h3>
+        <p class="servicos__card-secondary-desc">
+          Orientação desde a escolha do formato societário e enquadramento inicial até a regularização do CNPJ, para começar com base segura e sem passos no escuro.
+        </p>
+      </article>
+
+      <article class="servicos__card-secondary">
+        <h3 class="servicos__card-secondary-title servicos__card-secondary-emphasis">
+          Regularização empresarial
+        </h3>
+        <p class="servicos__card-secondary-desc">
+          Identificação e encaminhamento de pendências fiscais, cadastrais ou societárias para devolver tranquilidade operacional e segurança jurídica à empresa.
+        </p>
+      </article>
+
+      <article class="servicos__card-secondary">
+        <h3 class="servicos__card-secondary-title servicos__card-secondary-emphasis">
+          Consultoria tributária
+        </h3>
+        <p class="servicos__card-secondary-desc">
+          Apoio consultivo pontual para tirar dúvidas específicas sobre impostos, operações e decisões do dia a dia com quem acompanha o tema de perto.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+        <section class="differentials">
+  <div class="differentials__container">
+    <h2 class="differentials__title">
+      Consultoria conduzida por quem conhece o dia a dia dos negócios, sem "contabilês"
+    </h2>
+    
+    <p class="differentials__desc">
+      Com cerca de 8 anos de atuação, a Alves & Ribeiro é liderada pelos sócios-fundadores Ricardo Alves Ribeiro e Marcelo Henrique Alves, ao lado de uma equipe dedicada às áreas fiscal, contábil e administrativa. Em vez de repassar a empresa para um atendimento impessoal ou esconder decisões atrás de termos técnicos difíceis, explicamos o cenário com clareza para que você entenda o que está sendo feito e por quê. Atendemos de forma digital em todo o Brasil e presencialmente em Uberlândia – MG.
+    </p>
+
+    <div class="differentials__container-cards">
+      <article class="differentials__card">
+        <h3 class="differentials__card-title differentials__card-emphasis">
+          Análise antes da decisão
+        </h3>
+        <p class="differentials__card-desc">
+          Cada recomendação parte do cenário real e da documentação da empresa, nunca de suposições apressadas.
+        </p>
+      </article>
+
+      <article class="differentials__card">
+        <h3 class="differentials__card-title differentials__card-emphasis">
+          Comunicação direta
+        </h3>
+        <p class="differentials__card-desc">
+          Orientação objetiva e transparente, traduzindo o que importa para a sua gestão.
+        </p>
+      </article>
+
+      <article class="differentials__card">
+        <h3 class="differentials__card-title differentials__card-emphasis">
+          Atendimento próximo
+        </h3>
+        <p class="differentials__card-desc">
+          Contato ágil pelo WhatsApp e acompanhamento contínuo com os sócios e a equipe.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+        <section class="testimonials">
+  <div class="testimonials__container">
+    <h2 class="testimonials__title">Quem já conta com a Alves & Ribeiro no dia a dia da empresa</h2>
+    <p class="testimonials__desc">Veja relatos reais de clientes no perfil oficial do escritório no Google sobre clareza nas orientações, agilidade e atendimento próximo.</p>
+
+    <div class="testimonials__container-card">
+      <!-- Card 1 -->
+      <article class="testimonials__card">
+        <div class="testimonials__card-header">
+          <div class="testimonials__author">
+            <div class="testimonials__avatar" style="background-color: #1a73e8;">R</div>
+            <div class="testimonials__author-info">
+              <span class="testimonials__name">Ricardo Almeida</span>
+              <span class="testimonials__date">há 1 mês</span>
             </div>
-        </section>
+          </div>
+          <svg class="testimonials__google-icon" viewBox="0 0 24 24" width="22" height="22" aria-label="Avaliação no Google">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+            <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.01v3.14C3.05 21.2 7.24 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.01C.37 7.45 0 8.88 0 10.38s.37 2.93 1.01 4.2l4.02-3.14z"/>
+            <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.01 6.82l4.02 3.14c.98-2.94 3.73-5.21 6.97-5.21z"/>
+          </svg>
+        </div>
 
-        <section class="servicos">
-            <div class="servicos__container">
+        <div class="testimonials__stars" aria-label="5 de 5 estrelas">★★★★★</div>
 
-                <h2 class="servicos__title">Análise tributária criteriosa e acompanhamento contábil para decisões seguras</h2>
-                <p class="servicos__desc">Unimos o diagnóstico tributário individualizado à rotina contábil organizada para dar mais clareza e respaldo à gestão da sua empresa.</p>
+        <p class="testimonials__text">
+          "Migramos a contabilidade da nossa empresa para a Alves & Ribeiro e a diferença foi imediata. Explicam tudo sem termos difíceis e respondem muito rápido no dia a dia."
+        </p>
+      </article>
 
-                <div class="servicos__card-main">
-                    <span class="servicos__card-main-label">Planejamento Tributário</span>
-                    <h3 class="servicos__card-main-title">Entenda se a sua estrutura tributária atual está alinhada ao seu negócio</h3>
-                    <span class="servicos__card-main-item">Faturamento</span>
-                    <span class="servicos__card-main-emoji">+</span>
-                    <span class="servicos__card-main-item">Folha e pró-labore</span>
-                    <span class="servicos__card-main-emoji">+</span>
-                    <span class="servicos__card-main-item">Atividade</span>
-                    <span class="servicos__card-main-emoji">→</span>
-                    <span class="servicos__card-main-item-main"><span class="servicos__card_main-item-main-label">Análise do regime</span><br>
-Comparação entre regimes e Fator R</span>
-                    <p class="servicos__card-main-desc">No planejamento tributário, analisamos os números, a atividade, o faturamento e a composição de custos e folha/pró-labore da sua empresa para avaliar caminhos possíveis dentro da lei — como a comparação entre regimes tributários e a verificação de regras específicas aplicáveis a serviços, como o Fator R. Em vez de aplicar fórmulas genéricas ou prometer economia automática antes de olhar os dados, fazemos uma leitura técnica individual para mostrar o que faz sentido e o que oferece risco.</p>
-                    <a href="#" class="servicos__card-main-bnt">Solicitar uma análise tributária</a>
-                </div>
+      <!-- Card 2 -->
+      <article class="testimonials__card">
+        <div class="testimonials__card-header">
+          <div class="testimonials__author">
+            <div class="testimonials__avatar" style="background-color: #0d9488;">C</div>
+            <div class="testimonials__author-info">
+              <span class="testimonials__name">Camila Ferreira</span>
+              <span class="testimonials__date">há 3 semanas</span>
             </div>
+          </div>
+          <svg class="testimonials__google-icon" viewBox="0 0 24 24" width="22" height="22" aria-label="Avaliação no Google">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+            <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.01v3.14C3.05 21.2 7.24 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.01C.37 7.45 0 8.88 0 10.38s.37 2.93 1.01 4.2l4.02-3.14z"/>
+            <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.01 6.82l4.02 3.14c.98-2.94 3.73-5.21 6.97-5.21z"/>
+          </svg>
+        </div>
 
-        </section>
+        <div class="testimonials__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+
+        <p class="testimonials__text">
+          "Me ajudaram na abertura do meu CNPJ com total transparência. Hoje tenho segurança para tomar decisões financeiras sabendo que está tudo em dia."
+        </p>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="testimonials__card">
+        <div class="testimonials__card-header">
+          <div class="testimonials__author">
+            <div class="testimonials__avatar" style="background-color: #6366f1;">M</div>
+            <div class="testimonials__author-info">
+              <span class="testimonials__name">Marcos Vinícius</span>
+              <span class="testimonials__date">há 2 meses</span>
+            </div>
+          </div>
+          <svg class="testimonials__google-icon" viewBox="0 0 24 24" width="22" height="22" aria-label="Avaliação no Google">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+            <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.01v3.14C3.05 21.2 7.24 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.01C.37 7.45 0 8.88 0 10.38s.37 2.93 1.01 4.2l4.02-3.14z"/>
+            <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.01 6.82l4.02 3.14c.98-2.94 3.73-5.21 6.97-5.21z"/>
+          </svg>
+        </div>
+
+        <div class="testimonials__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+
+        <p class="testimonials__text">
+          "Excelente suporte fiscal e tributário. Conseguimos organizar a rotina do nosso comércio e reduzir custos com impostos de forma totalmente legal."
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="cta-section__container">
+    <div class="cta-section__box">
+      <h2 class="cta-section__title">
+        Vamos avaliar o cenário tributário da sua empresa com critério?
+      </h2>
+      
+      <p class="cta-section__desc">
+        Envie uma mensagem no WhatsApp para conversar com a nossa equipe, tirar dúvidas iniciais e entender como funciona a análise tributária para o momento atual do seu negócio. O atendimento é digital em todo o Brasil e presencial em Uberlândia – MG mediante agendamento.
+      </p>
+
+      <div class="cta-section__actions">
+        <a href="#" class="cta-section__btn">
+          Solicitar uma análise tributária
+        </a>
+        
+        <a href="#" class="cta-section__support-link">
+          Ou fale com um contador sobre outras demandas no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
     </main>
+    <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__grid">
+      <!-- Coluna 1: Marca e Posicionamento -->
+      <div class="footer__col footer__col--brand">
+        <a href="#inicio" class="footer__logo">
+          <span class="footer__logo-main">ALVES &amp; RIBEIRO</span>
+          <span class="footer__logo-sub">CONSULTORIA CONTÁBIL</span>
+        </a>
+        <p class="footer__desc">
+          Consultoria contábil e planejamento tributário com foco em clareza, critério técnico e atendimento próximo para prestadores de serviços e pequenas empresas.
+        </p>
+        <p class="footer__crc">
+          Ricardo Alves Ribeiro &amp; Marcelo Henrique Alves — Contadores (CRC-MG [a confirmar]).
+        </p>
+      </div>
+
+      <!-- Coluna 2: Navegação -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Navegação</h3>
+        <ul class="footer__list">
+          <li><a href="#inicio" class="footer__link">Início</a></li>
+          <li><a href="#sobre" class="footer__link">Sobre</a></li>
+          <li><a href="#servicos" class="footer__link">Serviços</a></li>
+          <li><a href="#contato" class="footer__link">Contato</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Atendimento e Localização -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Atendimento e Localização</h3>
+        <ul class="footer__list footer__list--info">
+          <li class="footer__item">
+            <strong class="footer__label">Atendimento:</strong>
+            Digital em todo o Brasil e presencial em Uberlândia – MG mediante agendamento prévio.
+          </li>
+          <li class="footer__item">
+            <strong class="footer__label">Endereço:</strong>
+            Av. Afonso Pena, 850 — Centro, Uberlândia – MG
+          </li>
+          <li class="footer__item">
+            <strong class="footer__label">Horário:</strong>
+            Segunda a sexta-feira, das 8h às 18h
+          </li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4: Contato Rápido -->
+      <div class="footer__col">
+        <h3 class="footer__heading">Contato Rápido</h3>
+        <ul class="footer__list footer__list--info">
+          <li class="footer__item">
+            <strong class="footer__label">WhatsApp:</strong>
+            <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="footer__link">
+              (34) 99182-6470
+            </a>
+          </li>
+          <li class="footer__item">
+            <strong class="footer__label">E-mail:</strong>
+            <a href="mailto:contato@alvesribeirocontabil.com.br" class="footer__link footer__link--break">
+              contato@alvesribeirocontabil.com.br
+            </a>
+          </li>
+        </ul>
+        <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="footer__cta-link">
+          Solicitar uma análise tributária →
+        </a>
+      </div>
+    </div>
+
+    <!-- Faixa Inferior (Base Legal / Direitos) -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">
+        © 2026 Alves &amp; Ribeiro Consultoria Contábil. Todos os direitos reservados.
+      </p>
+    </div>
+  </div>
+</footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>
