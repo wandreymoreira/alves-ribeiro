@@ -1,0 +1,11 @@
+<svg xmlns="www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="A+R">
+  <rect width="64" height="64" rx="12" fill="#173B67"/>
+  <g fill="none" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M7 46L15 18L23 46M10 37H20" stroke="#FFFFFF"/>
+    <path d="M32 29V39M27.5 34H36.5" stroke="#DCEAF5" stroke-width="3"/>
+    <path d="M41 46V18H49a7 7 0 0 1 0 14H41M49 32L57 46" stroke="#FFFFFF" stroke-linejoin="round"/>
+  </g>
+</svg>
+
+
+
