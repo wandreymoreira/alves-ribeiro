@@ -107,7 +107,7 @@ display: block;
   font-weight: 600;
   color: var(--color-primary);
   line-height: var(--line-height-heading);
-  margin-bottom: var(--space-16);
+  margin-bottom: var(--space-12);
 }
 
 .partners__desc {
@@ -115,11 +115,6 @@ display: block;
   font-size: var(--fs-md);
   line-height: var(--line-height-base);
   color: var(--color-text);
-  margin-bottom: var(--space-24);
-}
-
-.partners__media {
-  margin-bottom: var(--space-24);
 }
 
 .partners__img {
@@ -127,35 +122,188 @@ display: block;
   width: 100%;
   max-height: 240px;
   object-fit: cover;
+  object-position: 50% 20%;
   border-radius: var(--radius-large);
 }
 
 .partners__cards-container {
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+}
+
+.partners__card {
+  border-top: 1px solid var(--color-secondary);
+  padding-top: var(--space-24);
+}
+
+.partners__card-title {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+
+  
+}
+
+.partners__card-details {
+  
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--color-text-light);
+  line-height: var(--line-height-base);
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-16);
+}
+
+.partners__card-desc {
+font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+.team {
+  background-color: var(--color-background);
+  padding: var(--space-48) var(--space-16);
+}
+
+.team__container {
+  max-width: var(--container);
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   gap: var(--space-24);
 }
 
-.partners__card {
-  border-top: 2px solid var(--color-secondary);
-}
-
-.partners__card-title {
-  font-family: var(--font-title);
+.team__title {
+font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  font-weight: 600;
   color: var(--color-primary);
   line-height: var(--line-height-heading);
-  ma
+  margin-bottom: var(--space-12);
 }
 
-.partners__card-details {
-  margin-bottom: var(--space-16);
+.team__desc {
+  font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
 }
 
-.partners__card-desc {
+.team__areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+}
+
+.team__area-item {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-highlight);
+  border-radius: var(--radius-large);
+  padding: var(--space-12) var(--space-24);
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.team__area-item::before {
+  content: "+";
+  margin-right: var(--space-8);
+  font-size: var(--fs-xl);
+  line-height: 1;
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.cta-about {
+background-color: var(--color-highlight);
+  padding: var(--space-48) var(--space-16);
+}
+
+.cta-about__container {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.cta-about__box {
+  
+}
+
+.cta-about__title {
+font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-12);
+}
+
+.cta-about__title::before {
+content: "+";
+  margin-right: var(--space-8);
+  font-size: var(--fs-2xl);
+  line-height: 1;
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.cta-about__desc {
+font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  margin-top: var(--space-16);
+}
+
+.cta-about__actions {
+display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.cta-about__btn {
+display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  padding: var(--space-16) var(--space-32);
+  border-radius: var(--radius);
+  transition: background-color var(--transition-speed), transform var(--transition-speed);
+  width: 100%;
+  max-width: 340px;
+}
+
+.cta-about__btn:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
 
 }
 
-
+.cta-about__support-link {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition-speed);
+  text-align: center;
+} 
 
 @media (min-width: 768px) { 
 
@@ -186,11 +334,23 @@ display: block;
     height: 100%;
 }
 
+.team {
+    padding: var(--space-64) var(--space-24);
+  }
 
+  .team__desc {
+    font-size: var(--fs-md);
+  }
 
+  .team__areas {
+    gap: var(--space-16);
+  }
 
-
+  .cta-about {
+    padding: var(--space-64) var(--space-24);
+  }
 }
+
 
 @media (min-width: 1024px) {
   .page-hero {
@@ -209,9 +369,61 @@ display: block;
   .approach__container {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr; 
-    gap: 48px; 
+    gap: var(--space-48); 
     align-items: center; 
 
   }
+
+  .partners__cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+  }
+
+  .partners__img {
+ max-height: 460px;
+    height: 100%;
+  }
+
+  .team {
+    padding: var(--space-80) var(--space-24);
+  }
+
+  .team__container {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: var(--space-48);
+    align-items: center;
+  }
+
+  .team__areas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .team__area-item {
+    padding: var(--space-16) var(--space-24);
+  }
+
+  .cta-about {
+    padding: var(--space-80) var(--space-24);
+  }
+
+.cta-about__container {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-48);
+    align-items: center;
+}
+
+.cta-about__actions {
+  justify-content: center;
+}
+
+.cta-about__btn {
+    max-width: none;
+    width: auto;
+  }
+
 }
 
