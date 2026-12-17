@@ -1,0 +1,497 @@
+@charset "UTF-8";
+
+
+
+.services-hero {
+    background-color: var(--color-background);
+  padding: var(--space-48) var(--space-16);
+}
+
+.services-hero__container {
+    max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: left;
+}
+
+.services-hero__title {
+    font-family: var(--font-title);
+  font-size: var(--fs-3xl);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-16);
+}
+
+.services-hero__desc {
+    font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  margin-bottom: var(--space-24);
+}
+
+.services-hero__btn {
+    display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  padding: var(--space-16) var(--space-32);
+  border-radius: var(--radius);
+  transition: background-color var(--transition-speed), transform var(--transition-speed);
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+}
+
+.services-hero__btn:hover,
+.services-hero__btn:focus-visible {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.service-featured {
+  background-color: var(--color-white);
+  padding: var(--space-48) var(--space-16);
+}
+
+.service-featured__container {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.service-featured__label {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+  background-color: var(--color-highlight);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-16);
+}
+
+.service-featured__title {
+  font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-16);
+}
+
+.service-featured__desc {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  margin-bottom: var(--space-24);
+}
+
+.service-featured__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  padding: var(--space-16) var(--space-24);
+  border-radius: var(--radius);
+  width: 100%;
+  text-align: center;
+  transition: background-color var(--transition-speed), transform var(--transition-speed);
+}
+
+.service-featured__btn:hover,
+.service-featured__btn:focus-visible {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+/* Quadro Lateral (O que analisamos) */
+.service-featured__box {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-highlight);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-large);
+  padding: var(--space-24);
+}
+
+.service-featured__box-title {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-24);
+}
+
+.service-featured__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.service-featured__item {
+  position: relative;
+  padding-left: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.service-featured__item::before {
+  content: "+";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-secondary);
+  line-height: 1.2;
+}
+
+.service-featured__item-title {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.3;
+}
+
+.service-featured__item-desc {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+
+/* =========================================
+   1. CELULAR (Base — Mobile-First)
+   ========================================= */
+.services-list {
+  background-color: var(--color-white);
+  padding: var(--space-48) var(--space-16);
+}
+
+.services-list__container {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+.services-list__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+}
+
+/* Card Individual */
+.services-list__card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-highlight);
+  border-radius: var(--radius-large);
+  padding: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.services-list__card:hover {
+  border-color: var(--color-secondary);
+  box-shadow: 0 8px 20px rgba(23, 59, 103, 0.06);
+}
+
+.services-list__title {
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-16);
+  display: flex;
+  align-items: center;
+}
+
+.services-list__title::before {
+  content: "+";
+  margin-right: var(--space-8);
+  font-size: var(--fs-2xl);
+  line-height: 1;
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.services-list__desc {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  margin-bottom: var(--space-24);
+}
+
+/* Caixa interna: Quando faz sentido */
+.services-list__fit {
+  background-color: var(--color-background);
+  border-left: 3px solid var(--color-secondary);
+  border-radius: var(--radius);
+  padding: var(--space-16);
+  margin-bottom: var(--space-24);
+}
+
+.services-list__fit-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.services-list__fit-text {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+/* CTA do Bloco */
+.services-list__link {
+  margin-top: auto; /* Empurra o link para a base do card */
+  align-self: flex-start;
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--color-primary);
+  border-bottom: 1.5px solid var(--color-primary);
+  padding-bottom: var(--space-4);
+  transition: color var(--transition-speed), border-color var(--transition-speed);
+}
+
+.services-list__link:hover,
+.services-list__link:focus-visible {
+  color: var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+.cta-servicos {
+    background-color: var(--color-highlight);
+    padding: var(--space-48) var(--space-16);
+}
+
+.cta-servicos__container {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.cta-servicos__title {
+font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: var(--line-height-heading);
+  margin-bottom: var(--space-12);
+}
+
+.cta-servicos__title::before {
+content: "+";
+  margin-right: var(--space-8);
+  font-size: var(--fs-2xl);
+  line-height: 1;
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.cta-servicos__desc {
+font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  margin-top: var(--space-16);
+}
+
+.cta-servicos__actions {
+display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.cta-servicos__btn {
+display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  padding: var(--space-16) var(--space-32);
+  border-radius: var(--radius);
+  transition: background-color var(--transition-speed), transform var(--transition-speed);
+  width: 100%;
+  max-width: 340px;
+}
+
+.cta-servicos__btn:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+
+}
+
+.cta-servicos__support-link {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition-speed);
+  text-align: center;
+} 
+
+
+
+
+/* =========================================
+   2. TABLET (a partir de 768px)
+   ========================================= */
+@media (min-width: 768px) {
+
+    .services-hero {
+    padding: var(--space-64) var(--space-24);
+  }
+
+  .services-hero__container {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: var(--space-48);
+    align-items: center;
+  }
+
+  .services-hero__title {
+    margin-bottom: 0;
+  }
+
+  .services-hero__btn {
+    width: auto;
+    max-width: none;
+  }
+
+  .service-featured {
+    padding: var(--space-64) var(--space-24);
+  }
+
+  .service-featured__desc {
+    font-size: var(--fs-md);
+  }
+
+  .service-featured__btn {
+    width: auto;
+    padding: var(--space-16) var(--space-32);
+  }
+
+  .service-featured__box {
+    padding: var(--space-32);
+  }
+  .cta-servicos {
+    padding: var(--space-64) var(--space-24);
+  }
+}
+
+/* =========================================
+   3. TELAS GRANDES / DESKTOP (a partir de 1024px)
+   ========================================= */
+@media (min-width: 1024px) {
+
+    .services-hero {
+    padding: var(--space-96) var(--space-24);
+  }
+
+  .services-hero__title {
+    font-size: 3rem;
+  }
+
+  .service-featured {
+    padding: var(--space-80) var(--space-24);
+  }
+
+  .service-featured__container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--space-48);
+    align-items: center;
+  }
+
+  .services-list {
+    padding: var(--space-80) var(--space-24);
+  }
+
+  .services-list__grid {
+    gap: var(--space-32);
+  }
+
+  .services-list {
+    padding: var(--space-64) var(--space-24);
+  }
+
+  .services-list__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-24);
+  }
+
+  .services-list__card {
+    padding: var(--space-32);
+  }
+
+  .cta-servicos {
+    padding: var(--space-80) var(--space-24);
+  }
+
+.cta-servicos__container {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-48);
+    align-items: center;
+}
+
+.cta-servicos__actions {
+  justify-content: center;
+}
+
+.cta-servicos__btn {
+    max-width: none;
+    width: auto;
+  }
+
+}

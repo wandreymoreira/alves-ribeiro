@@ -57,6 +57,23 @@
   --radius-large: 8px;
 }
 
+/* =========================================
+   ESCALA DE TEXTO PARA TELAS GRANDES (DESKTOP)
+   ========================================= */
+@media (min-width: 1024px) {
+  :root {
+    --fs-xs: 0.8125rem;   /* 13px (era 12px) - Legendas e rodapé */
+    --fs-sm: 0.9375rem;   /* 15px (era 14px) - Textos secundários, labels */
+    --fs-base: 1.0625rem; /* 17px (era 16px) - Parágrafos principais */
+    --fs-md: 1.25rem;     /* 20px (era 18px) - Subheadlines e destaques */
+    --fs-lg: 1.375rem;    /* 22px (era 20px) - Títulos de cards / h3 */
+    --fs-xl: 1.75rem;     /* 28px (era 24px) - Subtítulos maiores */
+    --fs-2xl: 2.375rem;   /* 38px (era 32px) - Títulos de seção / h2 */
+    --fs-3xl: 3rem;       /* 48px (era 40px) - Título principal / h1 */
+  }
+}
+
+
 *, *::before, *::after { 
 box-sizing: border-box; } 
 
